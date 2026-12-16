@@ -1,0 +1,34 @@
+NobuSketch - scarica modelli da Sketchfab
+==========================================
+
+Avvio: doppio clic su NobuSketch.exe (non serve Python).
+Blender serve solo per FBX, OBJ, STL, PLY, USD, BLEND e per ridurre le texture.
+
+LA PRIMA VOLTA
+  1. Premi "Dove lo trovo?": si apre Sketchfab > Impostazioni > Password & API.
+  2. Copia "API Token", incollalo nell'app e premi "Verifica".
+     Il token resta salvato (cifrato) sul PC: non serve rimetterlo.
+
+UN MODELLO ALLA VOLTA
+  Incolla il link, scrivi il nome che vuoi (facoltativo) e premi Aggiungi (o Invio).
+  Senza nome usa il titolo del modello. Doppio clic su una riga (o F2) per rinominarla.
+
+UNA LISTA INTERA
+  "Carica lista..." apre un file di testo; "Incolla lista" usa quello che hai copiato.
+  Capisce le liste del gioco (DA_SCARICARE.txt, LEGGIMI.txt: nome a sinistra, link sotto)
+  e anche righe tipo "gatto https://sketchfab.com/..." o solo link (nome = titolo).
+  Quando carichi un file ti chiede se salvare nella cartella della lista.
+
+POI
+  Scegli Formato, Texture, cartella e premi "Scarica tutto": li fa uno dopo l'altro.
+  - GLB, glTF, USDZ e "Originale" arrivano diretti da Sketchfab.
+  - FBX, OBJ, STL, PLY, USD, BLEND e la riduzione delle texture passano da Blender
+    (trovato da solo in Program Files; se no pulsante "Blender...").
+  - glTF, OBJ e USD hanno piu' file: finiscono in una cartella col nome del modello.
+  - "Scrivi i crediti" aggiunge autore, licenza e link in CREDITI.txt (serve per le CC BY).
+  - Se chiudi a meta', la lista resta: alla riapertura riparte dai non finiti.
+  - "Ferma" interrompe; "Riprova errori" rimette in coda quelli andati male.
+
+LIMITI
+  Scarica solo i modelli che l'autore ha reso scaricabili (come il pulsante del sito);
+  quelli non scaricabili vengono segnati e saltati.

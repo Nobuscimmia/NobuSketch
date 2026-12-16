@@ -1,0 +1,11 @@
+# build
+dist/
+build/
+*.spec
+*.exe
+__pycache__/
+*.pyc
+
+# dati personali: mai nel repo
+config.json
+*.log
